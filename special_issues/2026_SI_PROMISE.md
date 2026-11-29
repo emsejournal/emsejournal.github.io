@@ -10,8 +10,8 @@ http://www.springer.com/computer/swe/journal/10664
 
 
 ## Contact person
-* Xiaoyu Sun, Australian National University - <EMAIL>
-* Csaba Nagy, Università della Svizzera italiana (USI) - <EMAIL>
+* Xiaoyu Sun, Australian National University - xiaoyu.sun1@anu.edu.au
+* Csaba Nagy, Università della Svizzera italiana (USI) - csaba.nagy@ieee.org
 
 
 ## Description of the Special Issue
