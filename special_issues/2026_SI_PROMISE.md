@@ -1,22 +1,17 @@
 # Call for Papers ― EMSE Special Issue on "Predictive Models and Data Analytics in Software Engineering”
 
 A special issue of the Empirical Software Engineering Journal. 
-http://www.springer.com/computer/swe/journal/10664
+https://link.springer.com/journal/10664
 
 
 ## Editors of the Special Issue
-* Xiaoyu Sun, Australian National University
-* Csaba Nagy, Università della Svizzera italiana (USI)
-
-
-## Contact person
 * Xiaoyu Sun, Australian National University - xiaoyu.sun1@anu.edu.au
-* Csaba Nagy, Università della Svizzera italiana (USI) - csaba.nagy@ieee.org
+* Csaba Nagy, Freelance Software Engineer, Zurich, Switzerland - csaba.nagy@ieee.org
 
 
 ## Description of the Special Issue
 
-This special issue in the Empirical Software Engineering journal is intended to provide practitioners and researchers with a venue to present insights, innovations, and solutions in construction and/or application of predictive models and data analytics in software engineering. Submitted papers must have a strong empirical basis/component to be eligible for this special issue. Empirical Software Engineering (http://link.springer.com/journal/10664) provides a forum for applied software engineering research with a strong empirical component and a venue for publishing empirical results relevant to both researchers and practitioners. In addition to the open call for papers, all authors with an accepted paper to PROMISE 2026 are encouraged to submit extended versions of their work. To comply with the goals of a journal publication, we are asking to revise and substantially extend original PROMISE 2026 papers. Some possible extensions can be adding additional practical applications determined through case studies or experiments, additional empirical validation, systematic comparisons with other approaches, or a sound theoretical foundation. Revised papers should explicitly explain how they extend the original PROMISE papers.
+This special issue in the Empirical Software Engineering journal is intended to provide practitioners and researchers with a venue to present insights, innovations, and solutions in construction and/or application of predictive models and data analytics in software engineering. Submitted papers must have a strong empirical basis/component to be eligible for this special issue. Empirical Software Engineering (https://link.springer.com/journal/10664) provides a forum for applied software engineering research with a strong empirical component and a venue for publishing empirical results relevant to both researchers and practitioners. In addition to the open call for papers, all authors with an accepted paper to PROMISE 2026 are encouraged to submit extended versions of their work. To comply with the goals of a journal publication, we are asking to revise and substantially extend original PROMISE 2026 papers. Some possible extensions can be adding additional practical applications determined through case studies or experiments, additional empirical validation, systematic comparisons with other approaches, or a sound theoretical foundation. Revised papers should explicitly explain how they extend the original PROMISE papers.
 
 All submissions will be reviewed using the Empirical Software Engineering Journal standards and will undergo a rigorous reviewing process. Reviews of extended papers may include some of the reviewers of the PROMISE 2026 paper as well as some new reviewers. The guest editors of the special issue are not permitted to submit.
 
@@ -24,7 +19,7 @@ Submitted papers should present original, unpublished work, relevant to one of t
 
 
 ## Submission Topics
-**Application-oriented papers:** prediction of cost, effort, quality, defects, business value; quantification and prediction of other intermediate or final properties of interest in software development regarding people, process or product aspects; using predictive models and data analytics in different settings, e.g. lean/agile, waterfall, distributed, and community-based software development; dealing with changing environments in software engineering tasks; dealing with multiple-objectives in software engineering tasks; using predictive models and software data analytics in policy and decision-making; generative AI, large language models (LLMs), and "vibe coding" for prediction and development.
+**Application-oriented papers:** prediction of cost, effort, quality, defects, business value; quantification and prediction of other intermediate or final properties of interest in software development regarding people, process or product aspects; using predictive models and data analytics in different settings, e.g. lean/agile, waterfall, distributed, and community-based software development; dealing with changing environments in software engineering tasks; dealing with multiple-objectives in software engineering tasks; using predictive models and software data analytics in policy and decision-making; generative AI, large language models (LLMs), and agentic coding for prediction and development.
 
 **Ethically-aligned papers:** can we apply and adjust our AI-for-SE tools (including predictive models) to handle ethical non-functional requirements such as inclusiveness, transparency, oversight and accountability, privacy, security, reliability, safety, diversity and fairness?
 
@@ -40,6 +35,6 @@ Submission Deadline: **April 29th, 2027**
 
 
 ## Submission Instructions
-Papers should be submitted through the Empirical Software Engineering editorial manager website (http://www.editorialmanager.com/emse/) as follows (1) select “Research Papers” and (2) later on the Additional Information page:
+Papers should be submitted through the Empirical Software Engineering editorial manager website (https://www.editorialmanager.com/emse/) as follows (1) select “Research Papers” and (2) later on the Additional Information page:
 Answer “Yes” to “Does this paper belong to a special issue?” and select “PROMISE 2026” for “Please select the issue your manuscript belongs to”.
-For formatting guidelines as well as submission instructions, visit http://www.springer.com/computer/swe/journal/10664?detailsPage=pltci_2530593
+For formatting guidelines as well as submission instructions, visit https://link.springer.com/journal/10664/submission-guidelines
