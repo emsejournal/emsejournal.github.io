@@ -6,7 +6,7 @@ https://link.springer.com/journal/10664
 
 ## Editors of the Special Issue
 * Xiaoyu Sun, Australian National University - xiaoyu.sun1@anu.edu.au
-* Csaba Nagy, Freelance Software Engineer - csaba.nagy@ieee.org
+* Csaba Nagy, PONTUM Software GmbH - csaba.nagy@ieee.org
 
 
 ## Description of the Special Issue
